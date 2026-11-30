@@ -1,0 +1,5 @@
+date,type,description,amount,category
+2026-11-01,Income,Employer salary,3200.00,Income
+2026-11-03,Expense,Apartment rent,1200.00,Housing
+2026-11-05,Expense,Metro grocery,85.00,Groceries
+2026-11-06,Expense,Shell fuel,65.00,Transport
