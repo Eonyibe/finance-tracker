@@ -1,0 +1,27 @@
+description,category
+metro supermarket produce,Groceries
+costco grocery bakery,Groceries
+shell fuel station,Transport
+presto train fare,Transport
+apartment monthly lease,Housing
+mortgage landlord payment,Housing
+rogers mobile internet,Utilities
+hydro water bill,Utilities
+starbucks cafe coffee,Dining
+restaurant takeout lunch,Dining
+amazon electronics purchase,Shopping
+clothing store shoes,Shopping
+employer salary deposit,Income
+freelance consulting income,Income
+church charity offering,Giving
+nonprofit donation contribution,Giving
+gas bill payment,Utilities
+food market lunch,Groceries
+unknown merchant xyz,Other
+transfer reference abc,Other
+MOBIL 0456,Transport
+UBER EATS ORDER,Dining
+AMZN MKTPLACE,Shopping
+WHOLE FOODS,Groceries
+PAYMENT THANK YOU,Other
+BELL CANADA,Utilities
