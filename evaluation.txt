@@ -1,0 +1,18 @@
+Accuracy: 21/26 = 80.8%
+Flagged for review: 19/26
+Per-class precision / recall / F1 (support)
+Dining: 1.00 / 0.67 / 0.80 (3)
+Giving: 1.00 / 1.00 / 1.00 (2)
+Groceries: 1.00 / 0.75 / 0.86 (4)
+Housing: 0.67 / 1.00 / 0.80 (2)
+Income: 1.00 / 1.00 / 1.00 (2)
+Other: 0.40 / 0.67 / 0.50 (3)
+Shopping: 1.00 / 0.67 / 0.80 (3)
+Transport: 0.67 / 0.67 / 0.67 (3)
+Utilities: 1.00 / 1.00 / 1.00 (4)
+Confusion pairs: {('Groceries', 'Groceries'): 3, ('Transport', 'Transport'): 2, ('Housing', 'Housing'): 2, ('Utilities', 'Utilities'): 4, ('Dining', 'Dining'): 2, ('Shopping', 'Shopping'): 2, ('Income', 'Income'): 2, ('Giving', 'Giving'): 2, ('Other', 'Other'): 2, ('Transport', 'Other'): 1, ('Dining', 'Transport'): 1, ('Shopping', 'Other'): 1, ('Groceries', 'Other'): 1, ('Other', 'Housing'): 1}
+Error: 'MOBIL 0456': expected Transport, got Other (review=True)
+Error: 'UBER EATS ORDER': expected Dining, got Transport (review=True)
+Error: 'AMZN MKTPLACE': expected Shopping, got Other (review=True)
+Error: 'WHOLE FOODS': expected Groceries, got Other (review=True)
+Error: 'PAYMENT THANK YOU': expected Other, got Housing (review=True)
